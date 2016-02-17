@@ -9,4 +9,4 @@ Basic Usage:
 Option       | Description       | Example
 ------------ | ----------------- | --------
 -h, --help   | Display the help  | 
--H, --header | Add a HTTP header | `$ graphql-doc-check --header "Header: value" -H "Another: value"`
+-H, --header | Add a HTTP header | `--header "Header: value" -H "Another: value"`
